@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星語指引｜2026年11月30日 - 12月6日 本週星座運勢</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts: Fredoka (美式圓潤標題) 與 Noto Sans TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Fredoka"', '"Noto Sans TC"', 'sans-serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        ink: '#1E1B18',
+                        cream: {
+                            base: '#FDF6E3',
+                            card: '#F5EBD0',
+                            deep: '#EBD9B4',
+                            pure: '#FFFDF7',
+                        },
+                        toon: {
+                            yellow: '#FFD166',
+                            coral: '#FF6B6B',
+                            mint: '#4ECDC4',
+                            sky: '#74C0FC',
+                            lavender: '#B197FC',
+                            orange: '#FF922B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* 美式復古卡通主視覺樣式（溫暖淺米色底色） */
+        body {
+            background-color: #FDF6E3;
+            background-image:
+                radial-gradient(#1E1B18 1.1px, transparent 1.1px),
+                radial-gradient(#FFD166 1.05px, #FDF6E3 1.05px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+            color: #1E1B18;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* 網點層疊淡化，確保溫暖淺米色閱讀舒適 */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(253, 246, 227, 0.9);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .comic-panel {
+            background-color: #F5EBD0;
+            border: 3px solid #1E1B18;
+            box-shadow: 5px 5px 0px #1E1B18;
+            border-radius: 20px;
+        }
+
+        .comic-panel-sm {
+            background-color: #FFFDF7;
+            border: 2.5px solid #1E1B18;
+            box-shadow: 3px 3px 0px #1E1B18;
+            border-radius: 16px;
+        }
+
+        .comic-btn {
+            border: 3px solid #1E1B18;
+            box-shadow: 4px 4px 0px #1E1B18;
+            border-radius: 14px;
+            transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+        }
+
+        .comic-btn:hover {
+            transform: translate(-1px, -1px);
+            box-shadow: 5px 5px 0px #1E1B18;
+        }
+
+        .comic-btn:active {
+            transform: translate(3px, 3px);
+            box-shadow: 1px 1px 0px #1E1B18;
+        }
+
+        .zodiac-comic-active {
+            background-color: #FFD166 !important;
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #1E1B18 !important;
+        }
+
+        /* 漫畫爆裂徽章 */
+        .comic-burst {
+            border: 2.5px solid #1E1B18;
+            box-shadow: 3px 3px 0px #1E1B18;
+        }
+
+        /* 面板切換動畫 */
+        .comic-pop-in {
+            animation: comicPopIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes comicPopIn {
+            0% {
+                opacity: 0;
+                transform: translateY(10px) scale(0.985);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* 3D 翻牌動畫 */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .preserve-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.7s cubic-bezier(0.2, 0.85, 0.3, 1.15);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-toon-yellow selection:text-ink relative">
+
+    <!-- 主容器 -->
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-10">
+
+        <!-- 美式卡通頂部 Header -->
+        <header class="comic-panel p-6 sm:p-8 mb-7 relative overflow-hidden">
+            <!-- 右上角裝飾漫畫星芒 -->
+            <div class="hidden sm:flex items-center justify-center w-16 h-16 rounded-full bg-toon-coral text-white font-display font-bold text-xs comic-burst rotate-12 absolute top-5 right-6 select-none">
+                POW! ★
+            </div>
+
+            <div class="flex flex-col items-center text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-toon-sky border-2.5 border-ink shadow-[3px_3px_0px_#1E1B18] text-ink font-display font-bold text-xs sm:text-sm tracking-wider mb-4 -rotate-1">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    <span>RETRO TOON COSMIC WEEKLY</span>
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+
+                <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-wide text-ink mb-3">
+                    星語指引・一週星座運勢
+                </h1>
+
+                <div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-toon-yellow border-2.5 border-ink shadow-[3px_3px_0px_#1E1B18] text-xs sm:text-base font-bold text-ink">
+                    <i data-lucide="calendar-days" class="w-4 h-4"></i>
+                    <span>2026年11月30日 - 12月6日 本週星座運勢</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- 互動工具列：四象星座篩選 + 查生日 + 抽指引卡 -->
+        <section class="comic-panel p-4 sm:p-5 mb-7">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                <!-- 四象星座篩選 -->
+                <div class="flex flex-wrap items-center justify-center gap-2 w-full lg:w-auto" id="element-filters">
+                    <button type="button" data-element="all" class="filter-btn comic-btn active px-3.5 py-2 text-xs sm:text-sm font-bold bg-toon-yellow text-ink cursor-pointer">
+                        ★ 全部星座
+                    </button>
+                    <button type="button" data-element="fire" class="filter-btn comic-btn px-3.5 py-2 text-xs sm:text-sm font-bold bg-cream-pure text-ink hover:bg-toon-coral/25 cursor-pointer">
+                        🔥 火象星座
+                    </button>
+                    <button type="button" data-element="earth" class="filter-btn comic-btn px-3.5 py-2 text-xs sm:text-sm font-bold bg-cream-pure text-ink hover:bg-toon-mint/30 cursor-pointer">
+                        🌿 土象星座
+                    </button>
+                    <button type="button" data-element="air" class="filter-btn comic-btn px-3.5 py-2 text-xs sm:text-sm font-bold bg-cream-pure text-ink hover:bg-toon-sky/35 cursor-pointer">
+                        🌪️ 風象星座
+                    </button>
+                    <button type="button" data-element="water" class="filter-btn comic-btn px-3.5 py-2 text-xs sm:text-sm font-bold bg-cream-pure text-ink hover:bg-toon-lavender/35 cursor-pointer">
+                        💧 水象星座
+                    </button>
+                </div>
+
+                <!-- 功能按鈕群 -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 w-full lg:w-auto">
+                    <button type="button" id="open-birthday-modal" class="comic-btn flex items-center gap-1.5 px-4 py-2 bg-cream-pure text-ink text-xs sm:text-sm font-bold cursor-pointer">
+                        <i data-lucide="cake" class="w-4 h-4"></i>
+                        <span>忘記星座？查生日</span>
+                    </button>
+
+                    <button type="button" id="open-oracle-modal" class="comic-btn flex items-center gap-1.5 px-4 py-2 bg-toon-coral text-white text-xs sm:text-sm font-bold cursor-pointer">
+                        <i data-lucide="wand-2" class="w-4 h-4"></i>
+                        <span>抽取本週星象指引卡</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 十二星座選擇器網格 -->
+        <section class="mb-7">
+            <div id="zodiac-grid" class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-2.5 sm:gap-3.5">
+                <!-- 由 JS 動態渲染 -->
+            </div>
+        </section>
+
+        <!-- 運勢詳情主面板 -->
+        <main id="horoscope-detail" class="comic-pop-in">
+            <!-- 頂部總覽卡片 -->
+            <div class="comic-panel p-6 sm:p-8 mb-6 relative overflow-hidden">
+                <!-- 背景卡通符號浮水印 -->
+                <div id="detail-watermark" class="hidden md:block absolute right-6 bottom-2 text-[140px] leading-none font-display font-bold text-ink/[0.06] select-none pointer-events-none">
+                    ♈
+                </div>
+
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 relative z-10">
+                    <div class="flex items-center gap-4 sm:gap-5">
+                        <div id="detail-symbol-box" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-toon-yellow border-3 border-ink shadow-[4px_4px_0px_#1E1B18] flex items-center justify-center text-4xl sm:text-5xl font-display font-bold text-ink shrink-0">
+                            ♈
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2.5 mb-1">
+                                <h2 id="detail-name" class="font-display text-2xl sm:text-4xl font-bold text-ink">牡羊座</h2>
+                                <span id="detail-element-badge" class="px-3 py-0.5 rounded-full text-xs font-black border-2 border-ink bg-toon-coral/40 text-ink">
+                                    火象星座
+                                </span>
+                            </div>
+                            <p id="detail-date" class="text-ink/80 text-xs sm:text-sm font-bold">3月21日 - 4月19日</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col md:items-end gap-2.5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs sm:text-sm font-bold text-ink">本週綜合星級</span>
+                            <div id="detail-stars" class="flex items-center gap-1">
+                                <!-- 星星由 JS 渲染 -->
+                            </div>
+                        </div>
+                        <div id="detail-keywords" class="flex flex-wrap gap-2">
+                            <!-- 關鍵字由 JS 渲染 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 總結語對話框 -->
+                <div class="mt-6 pt-5 border-t-2.5 border-ink relative z-10">
+                    <div class="comic-panel-sm p-4 sm:p-5 bg-cream-pure">
+                        <p id="detail-summary" class="text-ink text-sm sm:text-base font-medium leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 中間雙欄：四大維度＋本週開運指南 -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6">
+                <!-- 四大維度 (7 欄) -->
+                <div class="lg:col-span-7 comic-panel p-6 sm:p-7 flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-5">
+                        <h3 class="font-display text-lg sm:text-2xl font-bold text-ink flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-lg bg-toon-sky border-2 border-ink flex items-center justify-center">
+                                <i data-lucide="gauge" class="w-4 h-4"></i>
+                            </span>
+                            <span>四大維度運勢量表</span>
+                        </h3>
+                        <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-cream-pure border-2 border-ink">COMIC METER</span>
+                    </div>
+
+                    <div id="dimensions-container" class="space-y-4">
+                        <!-- 由 JS 渲染 -->
+                    </div>
+                </div>
+
+                <!-- 本週開運指南 (5 欄) -->
+                <div class="lg:col-span-5 comic-panel p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display text-lg sm:text-2xl font-bold text-ink flex items-center gap-2 mb-5">
+                            <span class="w-8 h-8 rounded-lg bg-toon-yellow border-2 border-ink flex items-center justify-center">
+                                <i data-lucide="star" class="w-4 h-4"></i>
+                            </span>
+                            <span>本週開運指南</span>
+                        </h3>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="comic-panel-sm p-3.5 bg-cream-pure">
+                                <div class="text-xs font-bold text-ink/70 mb-1 flex items-center gap-1">
+                                    <i data-lucide="palette" class="w-3.5 h-3.5"></i>
+                                    <span>幸運色彩</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span id="lucky-color-dot" class="w-4 h-4 rounded-full border-2 border-ink inline-block shrink-0"></span>
+                                    <span id="lucky-color-text" class="text-sm sm:text-base font-black text-ink">晴空藍</span>
+                                </div>
+                            </div>
+
+                            <div class="comic-panel-sm p-3.5 bg-cream-pure">
+                                <div class="text-xs font-bold text-ink/70 mb-1 flex items-center gap-1">
+                                    <i data-lucide="hash" class="w-3.5 h-3.5"></i>
+                                    <span>幸運數字</span>
+                                </div>
+                                <div id="lucky-number" class="text-sm sm:text-base font-black text-ink">3、17</div>
+                            </div>
+
+                            <div class="comic-panel-sm p-3.5 bg-cream-pure">
+                                <div class="text-xs font-bold text-ink/70 mb-1 flex items-center gap-1">
+                                    <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+                                    <span>幸運方位</span>
+                                </div>
+                                <div id="lucky-direction" class="text-sm sm:text-base font-black text-ink">東南方</div>
+                            </div>
+
+                            <div class="comic-panel-sm p-3.5 bg-cream-pure">
+                                <div class="text-xs font-bold text-ink/70 mb-1 flex items-center gap-1">
+                                    <i data-lucide="gem" class="w-3.5 h-3.5"></i>
+                                    <span>開運小物</span>
+                                </div>
+                                <div id="lucky-item" class="text-sm sm:text-base font-black text-ink">銀色鋼筆</div>
+                            </div>
+
+                            <div class="comic-panel-sm p-3.5 bg-toon-mint/25">
+                                <div class="text-xs font-black text-ink mb-1 flex items-center gap-1">
+                                    <i data-lucide="smile" class="w-3.5 h-3.5"></i>
+                                    <span>本週貴人星座</span>
+                                </div>
+                                <div id="lucky-match" class="text-sm sm:text-base font-black text-ink">天秤座</div>
+                            </div>
+
+                            <div class="comic-panel-sm p-3.5 bg-toon-coral/25">
+                                <div class="text-xs font-black text-ink mb-1 flex items-center gap-1">
+                                    <i data-lucide="alert-triangle" class="w-3.5 h-3.5"></i>
+                                    <span>需多磨合星座</span>
+                                </div>
+                                <div id="lucky-caution" class="text-sm sm:text-base font-black text-ink">處女座</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-toon-yellow border-2.5 border-ink shadow-[3px_3px_0px_#1E1B18] flex items-start gap-2.5">
+                        <i data-lucide="message-circle-heart" class="w-5 h-5 text-ink shrink-0 mt-0.5"></i>
+                        <p id="lucky-mantra" class="text-xs sm:text-sm font-bold text-ink leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 底部：每日運勢微提醒 (週一至週日) -->
+            <div class="comic-panel p-6 sm:p-7">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                    <h3 class="font-display text-lg sm:text-2xl font-bold text-ink flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-lg bg-toon-coral text-white border-2 border-ink flex items-center justify-center">
+                            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                        </span>
+                        <span>每日運勢微提醒（11/30 - 12/06）</span>
+                    </h3>
+                    <span class="text-xs font-bold text-ink/75">點擊星期切換當日能量重點</span>
+                </div>
+
+                <div id="daily-tabs" class="grid grid-cols-7 gap-1.5 sm:gap-2.5 mb-5">
+                    <!-- 由 JS 渲染 -->
+                </div>
+
+                <div id="daily-content" class="comic-panel-sm p-4 sm:p-5 bg-cream-pure flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-1.5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span id="daily-day-label" class="font-display font-bold text-base sm:text-lg text-ink">週一 (11/30)</span>
+                            <span id="daily-tag" class="px-2.5 py-0.5 rounded-full text-xs font-black bg-toon-sky border-2 border-ink text-ink">靈感爆發</span>
+                        </div>
+                        <p id="daily-tip" class="text-ink text-sm sm:text-base font-medium leading-relaxed"></p>
+                    </div>
+                    <div class="flex items-center sm:flex-col sm:items-end justify-between border-t-2 sm:border-t-0 pt-3 sm:pt-0 border-ink shrink-0">
+                        <span class="text-xs font-bold text-ink/75">當日能量值</span>
+                        <div class="flex items-baseline gap-0.5">
+                            <span id="daily-energy" class="text-2xl sm:text-3xl font-display font-bold text-ink">92</span>
+                            <span class="text-xs font-black text-ink">%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 頁尾 -->
+        <footer class="mt-10 comic-panel-sm p-4 text-center text-xs font-bold text-ink/80 space-y-1">
+            <p>星象運勢內容僅供生活娛樂與自我覺察參考，祝你度過愉快順心的一週！</p>
+            <p>© 2026 星語指引・一週星座運勢</p>
+        </footer>
+    </div>
+
+    <!-- Modal 1：快速查詢生日找星座 -->
+    <div id="birthday-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/60 backdrop-blur-[2px]">
+        <div class="comic-panel max-w-md w-full p-6 sm:p-7 relative comic-pop-in">
+            <button type="button" id="close-birthday-modal" class="comic-btn absolute top-4 right-4 w-9 h-9 bg-toon-coral text-white flex items-center justify-center cursor-pointer">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+
+            <div class="flex items-center gap-2 mb-2">
+                <span class="w-9 h-9 rounded-xl bg-toon-yellow border-2 border-ink flex items-center justify-center">
+                    <i data-lucide="cake" class="w-5 h-5"></i>
+                </span>
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">快速查詢你的太陽星座</h3>
+            </div>
+            <p class="text-xs sm:text-sm font-medium text-ink/80 mb-5">選擇出生月日，立即切換至專屬本週運勢。</p>
+
+            <div class="grid grid-cols-2 gap-3 mb-5">
+                <div>
+                    <label class="block text-xs font-black text-ink mb-1.5">出生月份</label>
+                    <select id="birth-month" class="w-full bg-cream-pure border-2.5 border-ink rounded-xl px-3.5 py-2.5 text-sm font-bold text-ink focus:outline-none focus:bg-toon-yellow/30">
+                        <option value="1">1 月</option>
+                        <option value="2">2 月</option>
+                        <option value="3">3 月</option>
+                        <option value="4">4 月</option>
+                        <option value="5">5 月</option>
+                        <option value="6">6 月</option>
+                        <option value="7">7 月</option>
+                        <option value="8">8 月</option>
+                        <option value="9">9 月</option>
+                        <option value="10">10 月</option>
+                        <option value="11">11 月</option>
+                        <option value="12">12 月</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-black text-ink mb-1.5">出生日期</label>
+                    <select id="birth-day" class="w-full bg-cream-pure border-2.5 border-ink rounded-xl px-3.5 py-2.5 text-sm font-bold text-ink focus:outline-none focus:bg-toon-yellow/30">
+                        <!-- 1~31 日由 JS 填充 -->
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" id="find-zodiac-btn" class="comic-btn w-full py-3 bg-toon-yellow text-ink font-display font-bold text-base cursor-pointer">
+                查看我的本週運勢！
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal 2：抽取本週星象指引卡 (3D 翻牌) -->
+    <div id="oracle-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/65 backdrop-blur-[2px]">
+        <div class="max-w-sm w-full relative flex flex-col items-center comic-pop-in">
+            <button type="button" id="close-oracle-modal" class="comic-btn self-end mb-3 w-10 h-10 bg-toon-coral text-white flex items-center justify-center cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="comic-panel-sm px-4 py-2.5 bg-toon-yellow text-center mb-4 w-full">
+                <h3 class="font-display text-xl font-bold text-ink">本週宇宙星象指引卡</h3>
+                <p class="text-xs font-bold text-ink/85">默念你的問題，點擊卡牌翻開卡通星語祝福！</p>
+            </div>
+
+            <div class="w-72 h-[390px] perspective-1000 cursor-pointer" id="oracle-card-wrapper">
+                <div id="oracle-card-inner" class="relative w-full h-full preserve-3d">
+                    <!-- 卡背 -->
+                    <div class="absolute inset-0 backface-hidden rounded-3xl bg-toon-sky border-3 border-ink shadow-[6px_6px_0px_#1E1B18] p-5 flex flex-col items-center justify-between">
+                        <div class="w-full flex justify-between font-display font-bold text-sm text-ink">
+                            <span>★ TOON</span>
+                            <span>ORACLE ★</span>
+                        </div>
+
+                        <div class="w-40 h-40 rounded-full bg-toon-yellow border-3 border-ink shadow-[4px_4px_0px_#1E1B18] flex flex-col items-center justify-center">
+                            <span class="text-5xl mb-1">🃏</span>
+                            <span class="font-display font-bold text-xs text-ink">TAP TO FLIP</span>
+                        </div>
+
+                        <div class="text-center">
+                            <p class="font-display font-bold text-ink text-base">點擊翻開本週指引</p>
+                            <p class="text-xs font-bold text-ink/75">2026 星象能量卡</p>
+                        </div>
+                    </div>
+
+                    <!-- 卡面 -->
+                    <div class="absolute inset-0 backface-hidden rotate-y-180 rounded-3xl bg-cream-card border-3 border-ink shadow-[6px_6px_0px_#1E1B18] p-6 flex flex-col items-center justify-between text-center">
+                        <div class="w-full flex items-center justify-between text-xs font-black text-ink border-b-2 border-ink pb-2">
+                            <span id="oracle-card-num">ARCANA I</span>
+                            <span>2026 冬季星語</span>
+                        </div>
+
+                        <div class="my-1">
+                            <div id="oracle-card-icon" class="w-16 h-16 mx-auto rounded-2xl bg-toon-yellow border-2.5 border-ink shadow-[3px_3px_0px_#1E1B18] flex items-center justify-center text-3xl mb-3">
+                                🌟
+                            </div>
+                            <h4 id="oracle-card-title" class="font-display text-2xl font-bold text-ink mb-2">晨曦破曉</h4>
+                            <span id="oracle-card-keyword" class="inline-block px-3 py-0.5 rounded-full text-xs font-black bg-toon-lavender border-2 border-ink text-ink">
+                                新的開始・勇氣
+                            </span>
+                        </div>
+
+                        <p id="oracle-card-desc" class="text-xs sm:text-sm font-medium text-ink leading-relaxed"></p>
+
+                        <button type="button" id="redraw-oracle-btn" class="comic-btn mt-2 px-4 py-1.5 bg-toon-mint text-ink text-xs font-black cursor-pointer">
+                            重新抽取一張
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. 十二星座在地化主資料 (2026年11月30日 - 12月6日)
+        // =========================================================================
+        const ZODIAC_DATA = [
+            {
+                id: 'aries',
+                name: '牡羊座',
+                enName: 'Aries',
+                symbol: '♈',
+                date: '3月21日 - 4月19日',
+                element: 'fire',
+                elementName: '火象星座',
+                stars: 4,
+                keywords: ['#行動力滿點', '#突破瓶頸', '#直覺敏銳'],
+                summary: '本週火星為你注入滿滿的行動能量，先前卡關的專案或猶豫不決的計畫，終於迎來破局契機。建議把專注力放在最核心的目標上，別被瑣事分散火力，你的果斷將贏得團隊的信任。',
+                dimensions: [
+                    { label: '整體運勢', score: 85, barClass: 'bg-toon-yellow', desc: '氣勢如虹的一週，適合主動出擊爭取機會，保持耐心能讓成果更穩固。' },
+                    { label: '愛情桃花', score: 78, barClass: 'bg-toon-coral', desc: '單身者容易在運動或聚會場合遇到聊得來的對象；有伴者適合安排一場小旅行增溫。' },
+                    { label: '事業學業', score: 90, barClass: 'bg-toon-sky', desc: '提案通過率極高，主管對你的執行力讚譽有加，注意文件細節即可完美過關。' },
+                    { label: '財富投資', score: 74, barClass: 'bg-toon-mint', desc: '正財運穩定成長，但週三前後容易有衝動購物的念頭，網購結帳前先冷靜十分鐘。' }
+                ],
+                lucky: {
+                    colorName: '珊瑚橘',
+                    colorHex: '#FF6B6B',
+                    number: '1、9',
+                    direction: '正南方',
+                    item: '香氛蠟燭',
+                    match: '射手座',
+                    caution: '巨蟹座',
+                    mantra: '「勇敢邁出第一步，宇宙自會為你鋪好接下來的路。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '蓄勢待發', energy: 86, tip: '適合盤點本週重要任務，把最難的事情排在上午處理效率最高。' },
+                    { day: '週二', date: '12/01', tag: '貴人現身', energy: 91, tip: '前輩或同事的一句無心提醒，可能成為你解決難題的關鍵鑰匙。' },
+                    { day: '週三', date: '12/02', tag: '理性消費', energy: 75, tip: '留意情緒性消費，下午茶改喝無糖綠茶能幫你維持清晰思緒。' },
+                    { day: '週四', date: '12/03', tag: '效率巔峰', energy: 94, tip: '溝通協調特別順暢，適合進行跨部門合作或重要簡報。' },
+                    { day: '週五', date: '12/04', tag: '社交魅力', energy: 88, tip: '下班後不妨答應朋友的聚餐邀約，有機會認識對未來有幫助的新朋友。' },
+                    { day: '週六', date: '12/05', tag: '身心充電', energy: 80, tip: '適合戶外踏青或流汗運動，把一週累積的壓力徹底釋放。' },
+                    { day: '週日', date: '12/06', tag: '沉澱規劃', energy: 83, tip: '留點獨處時間整理房間與思緒，為下週做好從容準備。' }
+                ]
+            },
+            {
+                id: 'taurus',
+                name: '金牛座',
+                enName: 'Taurus',
+                symbol: '♉',
+                date: '4月20日 - 5月20日',
+                element: 'earth',
+                elementName: '土象星座',
+                stars: 4,
+                keywords: ['#穩健收穫', '#偏財小確幸', '#品味生活'],
+                summary: '本週金星為你帶來溫暖而踏實的能量，過去幾週默默耕耘的努力開始看見實質回報。生活節奏變得舒適許多，適合花點心思打理居家環境或享受美食，身心安頓好，好運自然跟著來。',
+                dimensions: [
+                    { label: '整體運勢', score: 84, barClass: 'bg-toon-yellow', desc: '步調穩健的一週，按部就班就能把事情做到最好，無須隨外界起舞。' },
+                    { label: '愛情桃花', score: 86, barClass: 'bg-toon-coral', desc: '感情溫度穩定上升，一頓親手準備的晚餐或貼心小禮物，就能讓伴侶感動不已。' },
+                    { label: '事業學業', score: 80, barClass: 'bg-toon-sky', desc: '工作進入收尾與驗收階段，你的細心與耐力是團隊最可靠的定心丸。' },
+                    { label: '財富投資', score: 92, barClass: 'bg-toon-mint', desc: '財運表現亮眼！有望收到獎金、紅利或發現高 CP 值的理財標的。' }
+                ],
+                lucky: {
+                    colorName: '薄荷綠',
+                    colorHex: '#4ECDC4',
+                    number: '6、24',
+                    direction: '東北方',
+                    item: '陶瓷馬克杯',
+                    match: '摩羯座',
+                    caution: '水瓶座',
+                    mantra: '「慢下來感受生活的美好，豐盛正在悄悄向你靠近。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '穩步前進', energy: 82, tip: '照著自己的節奏處理待辦事項，不急不躁反而零失誤。' },
+                    { day: '週二', date: '12/01', tag: '財運加分', energy: 90, tip: '適合檢視記帳與理財配置，可能會發現一筆意外的小結餘。' },
+                    { day: '週三', date: '12/02', tag: '美食療癒', energy: 84, tip: '午餐吃頓喜歡的料理犒賞自己，好心情會帶動下午的工作運。' },
+                    { day: '週四', date: '12/03', tag: '溝通順暢', energy: 85, tip: '與客戶或合作夥伴的洽談氣氛融洽，有望達成雙贏共識。' },
+                    { day: '週五', date: '12/04', tag: '浪漫升溫', energy: 91, tip: '晚間適合約會或與家人共度溫馨時光，享受被愛包圍的感覺。' },
+                    { day: '週六', date: '12/05', tag: '居家美學', energy: 86, tip: '逛逛花市或家居選物店，為生活空間添購一點綠意吧。' },
+                    { day: '週日', date: '12/06', tag: '深度休息', energy: 88, tip: '睡到自然醒並泡個熱水澡，補足滿滿元氣迎接新的一週。' }
+                ]
+            },
+            {
+                id: 'gemini',
+                name: '雙子座',
+                enName: 'Gemini',
+                symbol: '♊',
+                date: '5月21日 - 6月21日',
+                element: 'air',
+                elementName: '風象星座',
+                stars: 5,
+                keywords: ['#貴人相助', '#靈感大爆發', '#人脈變現'],
+                summary: '本週水星與木星形成和諧相位，你的思緒格外清晰敏捷，非常適合提出新企劃或與久違的朋友聯繫。職場上容易遇到願意提拔你的貴人，保持開放的心態去傾聽不同意見，會為你開啟意想不到的合作契機。',
+                dimensions: [
+                    { label: '整體運勢', score: 94, barClass: 'bg-toon-yellow', desc: '本週幸運星榜首！資訊流通順暢，隨口聊出的點子都可能變成絕佳機會。' },
+                    { label: '愛情桃花', score: 88, barClass: 'bg-toon-coral', desc: '幽默感讓你魅力值飆升，單身者有機會在社群互動或講座中擦出火花。' },
+                    { label: '事業學業', score: 95, barClass: 'bg-toon-sky', desc: '腦袋轉速極快，適合腦力激盪、寫作、企劃與面試，表現令人驚豔。' },
+                    { label: '財富投資', score: 82, barClass: 'bg-toon-mint', desc: '透過朋友介紹或副業接案有不錯的進帳機會，多留意市場新趨勢。' }
+                ],
+                lucky: {
+                    colorName: '晴空藍',
+                    colorHex: '#74C0FC',
+                    number: '3、17',
+                    direction: '東南方',
+                    item: '銀色鋼筆',
+                    match: '天秤座',
+                    caution: '處女座',
+                    mantra: '「保持好奇心與真誠的交流，好運就藏在每一次對話裡。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '靈感爆發', energy: 92, tip: '早晨腦袋特別靈光，趕快把突然想到的好點子記錄在手機裡。' },
+                    { day: '週二', date: '12/01', tag: '人脈串聯', energy: 95, tip: '主動傳訊息問候久未聯絡的朋友，可能會帶來意想不到的好消息。' },
+                    { day: '週三', date: '12/02', tag: '聚焦重點', energy: 81, tip: '同時進行太多事容易分心，今天一次專心完成一件事就好。' },
+                    { day: '週四', date: '12/03', tag: '貴人提拔', energy: 96, tip: '會議上大方發表你的看法，你的獨到見解會讓關鍵人物眼睛一亮。' },
+                    { day: '週五', date: '12/04', tag: '魅力四射', energy: 90, tip: '週末夜非常適合參加藝文展覽或朋友聚會，享受輕鬆愉快的氛圍。' },
+                    { day: '週六', date: '12/05', tag: '短途探索', energy: 87, tip: '去一個沒去過的咖啡廳或街區走走，轉換環境能帶來新能量。' },
+                    { day: '週日', date: '12/06', tag: '閱讀充電', energy: 85, tip: '看本好書或追部優質影集，讓大腦在輕鬆狀態下吸收養分。' }
+                ]
+            },
+            {
+                id: 'cancer',
+                name: '巨蟹座',
+                enName: 'Cancer',
+                symbol: '♋',
+                date: '6月22日 - 7月22日',
+                element: 'water',
+                elementName: '水象星座',
+                stars: 4,
+                keywords: ['#內在安定', '#家庭溫暖', '#直覺準確'],
+                summary: '本週月亮能量溫柔地包覆著你，讓你在忙碌的年末時節依然能保有一份內心的平靜。你對周遭人的情緒察覺力特別敏銳，適時給予身邊人關心會收穫滿滿善意，但也要記得為自己設立健康的心理界線。',
+                dimensions: [
+                    { label: '整體運勢', score: 83, barClass: 'bg-toon-yellow', desc: '先安內再攘外的一週，把生活作息調整好，工作自然水到渠成。' },
+                    { label: '愛情桃花', score: 89, barClass: 'bg-toon-coral', desc: '溫柔體貼的特質格外迷人，單身者容易吸引到渴望穩定關係的對象。' },
+                    { label: '事業學業', score: 79, barClass: 'bg-toon-sky', desc: '適合處理幕後統整、資料歸檔或團隊協調工作，默默付出終會被看見。' },
+                    { label: '財富投資', score: 84, barClass: 'bg-toon-mint', desc: '居家生活用品或家人相關的支出較多，但都是提升幸福感的值得花費。' }
+                ],
+                lucky: {
+                    colorName: '奶油白',
+                    colorHex: '#FFFDF7',
+                    number: '2、11',
+                    direction: '正西方',
+                    item: '月光石飾品',
+                    match: '雙魚座',
+                    caution: '牡羊座',
+                    mantra: '「照顧好自己的情緒，就是對生活最溫柔的負責。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '直覺敏銳', energy: 84, tip: '相信你的第一直覺，對於覺得不對勁的合作條件多留個心眼。' },
+                    { day: '週二', date: '12/01', tag: '團隊和諧', energy: 86, tip: '你的細心協調化解了同事間的小誤會，大家都很感謝你的幫忙。' },
+                    { day: '週三', date: '12/02', tag: '情緒排毒', energy: 76, tip: '下班後關掉工作通知，聽聽輕音樂讓緊繃的神經徹底放鬆。' },
+                    { day: '週四', date: '12/03', tag: '家庭溫暖', energy: 88, tip: '打通電話給家人或跟伴侶聊聊心事，會獲得滿滿的情感支持。' },
+                    { day: '週五', date: '12/04', tag: '小確幸日', energy: 85, tip: '可能會收到朋友分享的甜點或小禮物，甜在心頭的一天。' },
+                    { day: '週六', date: '12/05', tag: '整理空間', energy: 82, tip: '斷捨離不需要的舊物，清出空間就能迎接新的好運氣。' },
+                    { day: '週日', date: '12/06', tag: '蓄滿能量', energy: 87, tip: '早點上床睡覺，優質的睡眠是你本週最強大的開運祕訣。' }
+                ]
+            },
+            {
+                id: 'leo',
+                name: '獅子座',
+                enName: 'Leo',
+                symbol: '♌',
+                date: '7月23日 - 8月22日',
+                element: 'fire',
+                elementName: '火象星座',
+                stars: 5,
+                keywords: ['#舞台焦點', '#創意無限', '#桃花朵朵'],
+                summary: '太陽與木星為你點亮聚光燈，本週你無論走到哪裡都自帶光芒！創意與表現欲達到高峰，非常適合展現才華、公開演講或主導新項目。感情與人際互動熱絡，盡情享受被讚美與肯定的美好時刻吧。',
+                dimensions: [
+                    { label: '整體運勢', score: 92, barClass: 'bg-toon-yellow', desc: '自信心爆棚的一週，只要你願意站出來主導，事情就會朝你期待的方向發展。' },
+                    { label: '愛情桃花', score: 94, barClass: 'bg-toon-coral', desc: '桃花運超級旺！單身者容易成為聚會焦點，有伴者能體驗偶像劇般的浪漫互動。' },
+                    { label: '事業學業', score: 89, barClass: 'bg-toon-sky', desc: '創意提案大受歡迎，適合大膽展現個人風格，但別忘了給隊友表現空間。' },
+                    { label: '財富投資', score: 81, barClass: 'bg-toon-mint', desc: '娛樂與社交開銷略增，建議設定預算上限，就能玩得盡興又不傷荷包。' }
+                ],
+                lucky: {
+                    colorName: '向日葵黃',
+                    colorHex: '#FFD166',
+                    number: '5、19',
+                    direction: '正東方',
+                    item: '金屬手錶',
+                    match: '牡羊座',
+                    caution: '天蠍座',
+                    mantra: '「你不需要刻意討好誰，做最真實耀眼的自己就足夠迷人。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '氣場全開', energy: 91, tip: '穿上最有自信的戰袍去上班，好氣色會為你帶來好運氣。' },
+                    { day: '週二', date: '12/01', tag: '創意閃耀', energy: 93, tip: '遇到難題時換個角度思考，你的獨特點子會讓眾人拍案叫絕。' },
+                    { day: '週三', date: '12/02', tag: '傾聽藝術', energy: 80, tip: '討論時多聽聽他人的建議，結合眾人智慧會讓計畫更無懈可擊。' },
+                    { day: '週四', date: '12/03', tag: '桃花盛開', energy: 95, tip: '魅力指數破表，曖昧中的人不妨主動約對方吃頓晚餐吧！' },
+                    { day: '週五', date: '12/04', tag: '歡樂派對', energy: 94, tip: '盡情享受週五夜晚的聚會時光，你的熱情會感染身邊每一個人。' },
+                    { day: '週六', date: '12/05', tag: '藝文充電', energy: 86, tip: '看場電影、聽演唱會或逛展覽，美好的藝術體驗能激發新靈感。' },
+                    { day: '週日', date: '12/06', tag: '從容收心', energy: 84, tip: '下午喝杯手沖咖啡，靜心規劃下週目標，保持王者般的從容。' }
+                ]
+            },
+            {
+                id: 'virgo',
+                name: '處女座',
+                enName: 'Virgo',
+                symbol: '♍',
+                date: '8月23日 - 9月22日',
+                element: 'earth',
+                elementName: '土象星座',
+                stars: 4,
+                keywords: ['#化繁為簡', '#細節致勝', '#健康升級'],
+                summary: '本週你擁有極佳的分析與整理能力，適合把累積已久的雜務一次清零。工作上你的專業與嚴謹將成為關鍵優勢，幫團隊避開潛在風險。不過記得適時放過自己，不必事事追求一百分，八十分的從容會讓你更快樂。',
+                dimensions: [
+                    { label: '整體運勢', score: 82, barClass: 'bg-toon-yellow', desc: '秩序感回歸的一週，把混亂理順之後，你會感受到前所未有的輕鬆。' },
+                    { label: '愛情桃花', score: 77, barClass: 'bg-toon-coral', desc: '對感情容易想太多，試著把心裡的期待直接說出來，別讓對方猜心思。' },
+                    { label: '事業學業', score: 91, barClass: 'bg-toon-sky', desc: '數據分析、合約審閱與進度控管表現滿分，是老闆眼中最安心的得力助手。' },
+                    { label: '財富投資', score: 85, barClass: 'bg-toon-mint', desc: '精打細算的好習慣為你省下不少冤枉錢，適合規劃年底的定期定額投資。' }
+                ],
+                lucky: {
+                    colorName: '暖杏米',
+                    colorHex: '#EBD9B4',
+                    number: '4、14',
+                    direction: '西南方',
+                    item: '質感記事本',
+                    match: '金牛座',
+                    caution: '雙子座',
+                    mantra: '「完成比完美更重要，給自己多一點溫柔與鼓勵。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '井然有序', energy: 88, tip: '花15分鐘整理桌面與電子信箱，清爽的環境能大幅提升效率。' },
+                    { day: '週二', date: '12/01', tag: '專業發光', energy: 90, tip: '你的細心抓出了報告中的小錯誤，成功替團隊守住品質關卡。' },
+                    { day: '週三', date: '12/02', tag: '放鬆肩頸', energy: 76, tip: '久坐容易肩頸緊繃，每隔一小時起來伸展筋骨、多喝溫開水。' },
+                    { day: '週四', date: '12/03', tag: '真誠溝通', energy: 82, tip: '用溫和的語氣表達關心，能讓伴侶或家人更感受到你的愛意。' },
+                    { day: '週五', date: '12/04', tag: '完美收官', energy: 87, tip: '順利完成本週所有進度，下班後可以無憂無慮地享受週末了。' },
+                    { day: '週六', date: '12/05', tag: '健康飲食', energy: 84, tip: '嘗試自己做頓健康輕食，清爽無負擔的飲食讓身體感覺更輕盈。' },
+                    { day: '週日', date: '12/06', tag: '心靈留白', energy: 81, tip: '放下手機半天，去公園散步曬曬太陽，享受單純放空的幸福。' }
+                ]
+            },
+            {
+                id: 'libra',
+                name: '天秤座',
+                enName: 'Libra',
+                symbol: '♎',
+                date: '9月23日 - 10月23日',
+                element: 'air',
+                elementName: '風象星座',
+                stars: 4,
+                keywords: ['#合作雙贏', '#美感提升', '#社交紅人'],
+                summary: '守護星金星為你帶來優雅的人際磁場，本週你在溝通協調與談判上無往不利，非常適合簽約、結盟或修復人際關係。生活中對美感的敏銳度提升，換個新髮型或添購秋冬新裝，都能為你招來好運氣。',
+                dimensions: [
+                    { label: '整體運勢', score: 87, barClass: 'bg-toon-yellow', desc: '人和氣順的一週，微笑與禮貌是你最強大的通行證，處處都有貴人幫忙。' },
+                    { label: '愛情桃花', score: 90, barClass: 'bg-toon-coral', desc: '戀愛運甜度滿分！單身者有望透過朋友牽線認識優質對象，互動自然又心動。' },
+                    { label: '事業學業', score: 84, barClass: 'bg-toon-sky', desc: '團隊合作專案進展順利，你擅長平衡各方意見的能力發揮了關鍵作用。' },
+                    { label: '財富投資', score: 79, barClass: 'bg-toon-mint', desc: '容易為了美妝服飾或社交聚餐花錢，建議挑選真正經典耐用的單品。' }
+                ],
+                lucky: {
+                    colorName: '薰衣草紫',
+                    colorHex: '#B197FC',
+                    number: '7、22',
+                    direction: '西北方',
+                    item: '淡雅香水',
+                    match: '雙子座',
+                    caution: '摩羯座',
+                    mantra: '「在傾聽他人的同時，也別忘了把自己的感受放在第一位。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '優雅開場', energy: 85, tip: '保持從容微笑面對週一症候群，好心情會吸引好事發生。' },
+                    { day: '週二', date: '12/01', tag: '合作順利', energy: 89, tip: '適合與客戶開會或簽署合作協議，雙方都能獲得滿意的條件。' },
+                    { day: '週三', date: '12/02', tag: '果斷抉擇', energy: 78, tip: '遇到選擇題時別糾結太久，選那個讓你第一眼就心動的選項吧。' },
+                    { day: '週四', date: '12/03', tag: '甜蜜互動', energy: 92, tip: '感情運極佳的一天，適合主動傳訊邀約心儀對象共進晚餐。' },
+                    { day: '週五', date: '12/04', tag: '人氣爆棚', energy: 90, tip: '朋友聚會中你是最受歡迎的開心果，盡情享受愉快的聊天時光。' },
+                    { day: '週六', date: '12/05', tag: '美學體驗', energy: 86, tip: '逛街挖寶或預約美甲護髮，投資自己的外在會讓你自信倍增。' },
+                    { day: '週日', date: '12/06', tag: '平衡身心', energy: 84, tip: '做做瑜珈或伸展運動，讓身心回到最和諧平衡的狀態。' }
+                ]
+            },
+            {
+                id: 'scorpio',
+                name: '天蠍座',
+                enName: 'Scorpio',
+                symbol: '♏',
+                date: '10月24日 - 11月22日',
+                element: 'water',
+                elementName: '水象星座',
+                stars: 4,
+                keywords: ['#深度洞察', '#財運看漲', '#破繭蛻變'],
+                summary: '本週你的洞察力與專注力驚人，能夠一眼看穿問題的核心本質，非常適合處理複雜的任務或進行深度研究。財運方面有不錯的進帳訊號，過去的投資或努力開始看見豐碩果實，保持低調務實將讓你走得更遠。',
+                dimensions: [
+                    { label: '整體運勢', score: 86, barClass: 'bg-toon-yellow', desc: '內在力量強大的一週，不鳴則已、一鳴驚人，用實力說話最有力。' },
+                    { label: '愛情桃花', score: 82, barClass: 'bg-toon-coral', desc: '渴望心靈層面的深度交流，與伴侶坦誠分享內心想法能讓感情更加緊密。' },
+                    { label: '事業學業', score: 88, barClass: 'bg-toon-sky', desc: '危機處理能力一流，別人搞不定的棘手案件到了你手上都能迎刃而解。' },
+                    { label: '財富投資', score: 91, barClass: 'bg-toon-mint', desc: '偏財與投資眼光精準，適合檢視資產配置，有機會獲得額外獎金或分紅。' }
+                ],
+                lucky: {
+                    colorName: '復古紅',
+                    colorHex: '#FF6B6B',
+                    number: '8、13',
+                    direction: '正北方',
+                    item: '黑曜石手鍊',
+                    match: '巨蟹座',
+                    caution: '獅子座',
+                    mantra: '「放下對掌控的執著，信任生命之流會帶你去往更好的地方。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '專注模式', energy: 87, tip: '戴上耳機進入心流狀態，上午就能搞定本週最核心的工作。' },
+                    { day: '週二', date: '12/01', tag: '財星高照', energy: 92, tip: '對市場資訊特別敏銳，適合研究理財標的或處理財務規劃。' },
+                    { day: '週三', date: '12/02', tag: '柔軟溝通', energy: 79, tip: '表達意見時語氣放軟一點，能避免不必要的誤會與防備心。' },
+                    { day: '週四', date: '12/03', tag: '突破難關', energy: 90, tip: '直覺幫你找到解決問題的捷徑，成就感滿滿的一天。' },
+                    { day: '週五', date: '12/04', tag: '深度對談', energy: 85, tip: '適合與知心好友或伴侶小酌聊天，暢談彼此的夢想與近況。' },
+                    { day: '週六', date: '12/05', tag: '獨處充電', energy: 83, tip: '享受不被打擾的個人時光，看看推理電影或泡個熱水澡很療癒。' },
+                    { day: '週日', date: '12/06', tag: '能量重整', energy: 86, tip: '把心裡的煩惱寫下來再撕掉，用輕盈的心情迎接新的一週。' }
+                ]
+            },
+            {
+                id: 'sagittarius',
+                name: '射手座',
+                enName: 'Sagittarius',
+                symbol: '♐',
+                date: '11月23日 - 12月21日',
+                element: 'fire',
+                elementName: '火象星座',
+                stars: 5,
+                keywords: ['#生日月加持', '#好運連連', '#視野拓展'],
+                summary: '生日快樂，射手座！太陽正運行在你的本命宮位，為你帶來一整週的好運與活力。你的樂觀與遠見吸引許多志同道合的夥伴靠近，非常適合規劃旅行、進修新技能或啟動人生新目標，宇宙正全力為你喝采！',
+                dimensions: [
+                    { label: '整體運勢', score: 95, barClass: 'bg-toon-yellow', desc: '主場優勢全開！想做的事情就大膽去嘗試，幸運女神就站在你這邊。' },
+                    { label: '愛情桃花', score: 89, barClass: 'bg-toon-coral', desc: '陽光開朗的笑容最具殺傷力，旅途中或學習課程裡容易遇見心動對象。' },
+                    { label: '事業學業', score: 92, barClass: 'bg-toon-sky', desc: '適合拓展海外業務、跨界合作或考取證照，格局打開後機會源源不絕。' },
+                    { label: '財富投資', score: 85, barClass: 'bg-toon-mint', desc: '正財運隨著業績水漲船高，投資自己大腦的進修費用未來都會加倍奉還。' }
+                ],
+                lucky: {
+                    colorName: '天空藍',
+                    colorHex: '#74C0FC',
+                    number: '3、21',
+                    direction: '東北方',
+                    item: '帆布托特包',
+                    match: '獅子座',
+                    caution: '雙魚座',
+                    mantra: '「把目光投向遠方，你所嚮往的自由與風景都在前方等你。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '活力滿格', energy: 94, tip: '帶著滿滿正能量開啟新的一週，你的樂觀感染了整個辦公室。' },
+                    { day: '週二', date: '12/01', tag: '拓展視野', energy: 92, tip: '適合接觸新領域的知識或報名線上課程，靈感源源不絕。' },
+                    { day: '週三', date: '12/02', tag: '細心核對', energy: 80, tip: '行程滿檔時記得確認時間與地點，別因為太興奮而記錯細節。' },
+                    { day: '週四', date: '12/03', tag: '好運降臨', energy: 96, tip: '生日月的幸運高峰！可能會收到驚喜禮物或期待已久的好消息。' },
+                    { day: '週五', date: '12/04', tag: '慶生聚會', energy: 95, tip: '約上三五好友一起慶祝聚餐，在歡笑聲中接收大家的祝福。' },
+                    { day: '週六', date: '12/05', tag: '說走就走', energy: 91, tip: '非常適合安排一日輕旅行，到大自然呼吸新鮮空氣超級充電。' },
+                    { day: '週日', date: '12/06', tag: '許下心願', energy: 88, tip: '在筆記本寫下未來一年的三個大目標，宇宙會幫你加速實現。' }
+                ]
+            },
+            {
+                id: 'capricorn',
+                name: '摩羯座',
+                enName: 'Capricorn',
+                symbol: '♑',
+                date: '12月22日 - 1月19日',
+                element: 'earth',
+                elementName: '土象星座',
+                stars: 4,
+                keywords: ['#沉潛蓄力', '#長遠佈局', '#貴人暗助'],
+                summary: '本週適合放慢外在衝刺的腳步，轉而進行內在的盤點與長遠規劃。你在職場上的穩重與擔當早已被高層看在眼裡，雖然表面平靜，但許多好機會正在幕後醞釀。多留點時間休息，為即將到來的生日月儲備能量。',
+                dimensions: [
+                    { label: '整體運勢', score: 81, barClass: 'bg-toon-yellow', desc: '靜水流深的一週，不急著表現，默默把基本功打扎實就是最大的勝利。' },
+                    { label: '愛情桃花', score: 78, barClass: 'bg-toon-coral', desc: '感情走細水長流路線，忙碌之餘別忘了傳個貼圖或訊息關心另一半。' },
+                    { label: '事業學業', score: 87, barClass: 'bg-toon-sky', desc: '適合制定明年第一季的目標藍圖，清晰的策略規劃讓你穩操勝券。' },
+                    { label: '財富投資', score: 86, barClass: 'bg-toon-mint', desc: '穩健保守的理財策略發揮作用，抗跌能力強，適合長期持有優質資產。' }
+                ],
+                lucky: {
+                    colorName: '炭筆灰',
+                    colorHex: '#6B7280',
+                    number: '4、10',
+                    direction: '正北方',
+                    item: '真皮卡夾',
+                    match: '處女座',
+                    caution: '天秤座',
+                    mantra: '「每一步踏實的累積，都會在最剛好的時刻開花結果。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '策略思考', energy: 84, tip: '適合拉高視角檢視年度目標，找出最值得投入時間的關鍵項目。' },
+                    { day: '週二', date: '12/01', tag: '幕後貴人', energy: 86, tip: '長輩或資深前輩私下給你的建議很有價值，不妨虛心採納。' },
+                    { day: '週三', date: '12/02', tag: '適度放手', energy: 77, tip: '學會把部分任務授權給信任的夥伴，別把所有責任都往自己肩上扛。' },
+                    { day: '週四', date: '12/03', tag: '穩健推進', energy: 85, tip: '按部就班完成重要報表，精準的數據分析讓你獲得高度評價。' },
+                    { day: '週五', date: '12/04', tag: '溫馨陪伴', energy: 82, tip: '下班早點回家陪家人吃飯，簡單的日常就是最棒的舒壓方式。' },
+                    { day: '週六', date: '12/05', tag: '養生保健', energy: 80, tip: '適合去按摩舒壓或泡溫泉，好好照顧辛勞了一整年的身體。' },
+                    { day: '週日', date: '12/06', tag: '靜心閱讀', energy: 83, tip: '閱讀人物傳記或商業趨勢文章，能為你帶來全新的啟發。' }
+                ]
+            },
+            {
+                id: 'aquarius',
+                name: '水瓶座',
+                enName: 'Aquarius',
+                symbol: '♒',
+                date: '1月20日 - 2月18日',
+                element: 'air',
+                elementName: '風象星座',
+                stars: 4,
+                keywords: ['#社群活躍', '#跨界靈感', '#友誼萬歲'],
+                summary: '本週你的社交圈異常熱絡，容易在社群媒體、興趣社團或朋友聚會中遇到頻率相近的靈魂夥伴。你腦海中的前衛點子特別容易獲得共鳴，非常適合發起團購、線上活動或跨領域合作，享受與眾不同的樂趣。',
+                dimensions: [
+                    { label: '整體運勢', score: 88, barClass: 'bg-toon-yellow', desc: '人際網帶來好運的一週，多參與團體交流，你的奇思妙想會大受歡迎。' },
+                    { label: '愛情桃花', score: 84, barClass: 'bg-toon-coral', desc: '從朋友昇華成戀人的機率很高！聊得來、三觀契合是你最心動的關鍵。' },
+                    { label: '事業學業', score: 87, barClass: 'bg-toon-sky', desc: '科技工具與 AI 應用幫你省下大量時間，創新提案容易獲得年輕族群青睞。' },
+                    { label: '財富投資', score: 80, barClass: 'bg-toon-mint', desc: '對新興科技或環保概念股感興趣，小額嘗試即可，切記做好風險控管。' }
+                ],
+                lucky: {
+                    colorName: '汽水青',
+                    colorHex: '#4ECDC4',
+                    number: '7、11',
+                    direction: '東南方',
+                    item: '無線藍牙耳機',
+                    match: '雙子座',
+                    caution: '金牛座',
+                    mantra: '「你的獨特就是最大的天賦，勇敢走出屬於自己的軌道吧。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '腦洞大開', energy: 89, tip: '用創新的工作方法解決老問題，效率翻倍讓同事佩服不已。' },
+                    { day: '週二', date: '12/01', tag: '社群人氣', energy: 91, tip: '在社群分享你的生活觀點或作品，會收到許多意想不到的迴響。' },
+                    { day: '週三', date: '12/02', tag: '保持耐心', energy: 78, tip: '遇到思維較傳統的人時多點耐心解釋，求同存異能讓合作更順利。' },
+                    { day: '週四', date: '12/03', tag: '團隊驚喜', energy: 90, tip: '與志同道合的夥伴一起腦力激盪，激發出令人興奮的新計畫。' },
+                    { day: '週五', date: '12/04', tag: '朋友歡聚', energy: 92, tip: '參加桌遊聚會或主題派對，在輕鬆互動中結識有趣的新朋友。' },
+                    { day: '週六', date: '12/05', tag: '探索新知', energy: 85, tip: '逛逛獨立書店、市集或科技展，滿足你源源不絕的好奇心。' },
+                    { day: '週日', date: '12/06', tag: '數位排毒', energy: 84, tip: '減少滑手機的時間，聽聽黑膠或純音樂，讓思緒自由飛翔。' }
+                ]
+            },
+            {
+                id: 'pisces',
+                name: '雙魚座',
+                enName: 'Pisces',
+                symbol: '♓',
+                date: '2月19日 - 3月20日',
+                element: 'water',
+                elementName: '水象星座',
+                stars: 4,
+                keywords: ['#事業高光', '#夢想成真', '#溫柔堅定'],
+                summary: '海王星與木星為你的事業宮位帶來夢幻般的好運，過去你以為只是隨口許下的心願，本週有機會迎來具體實現的契機！藝術感知力與同理心讓你備受喜愛，只要保持清晰的時間管理，就能優雅地拿下漂亮成績單。',
+                dimensions: [
+                    { label: '整體運勢', score: 89, barClass: 'bg-toon-yellow', desc: '心想事成指數極高的一週，保持正向信念，宇宙會把對的人事物送到你身邊。' },
+                    { label: '愛情桃花', score: 91, barClass: 'bg-toon-coral', desc: '浪漫氛圍濃厚，單身者容易遇到溫柔體貼的對象；有伴者感情甜如蜜。' },
+                    { label: '事業學業', score: 88, barClass: 'bg-toon-sky', desc: '作品與表現獲得主管公開表揚，設計、行銷、助人相關領域運勢尤其旺。' },
+                    { label: '財富投資', score: 79, barClass: 'bg-toon-mint', desc: '耳根子較軟，遇到推銷或人情請託時記得三思，守住荷包就是賺到。' }
+                ],
+                lucky: {
+                    colorName: '夢幻紫',
+                    colorHex: '#B197FC',
+                    number: '2、12',
+                    direction: '正東方',
+                    item: '水晶手鍊',
+                    match: '巨蟹座',
+                    caution: '射手座',
+                    mantra: '「溫柔也是一種強大的力量，相信自己值得擁有所有的美好。」'
+                },
+                daily: [
+                    { day: '週一', date: '11/30', tag: '美夢啟航', energy: 88, tip: '把腦海中的靈感寫成具體步驟，夢想就從今天開始落地。' },
+                    { day: '週二', date: '12/01', tag: '職場肯定', energy: 92, tip: '你的貼心與好品味獲得客戶讚賞，有望促成後續長期合作。' },
+                    { day: '週三', date: '12/02', tag: '守護界線', energy: 77, tip: '別為了不好意思拒絕而接下超出負荷的工作，量力而為最重要。' },
+                    { day: '週四', date: '12/03', tag: '浪漫心動', energy: 93, tip: '傍晚的夕陽特別美，適合約喜歡的人一起散步喝杯熱可可。' },
+                    { day: '週五', date: '12/04', tag: '好運連連', energy: 90, tip: '抽獎運或小確幸不錯，下班路上不妨買張彩券試試手氣。' },
+                    { day: '週六', date: '12/05', tag: '水邊療癒', energy: 87, tip: '去海邊走走、看看湖景或去游泳，水元素能幫你快速淨化能量。' },
+                    { day: '週日', date: '12/06', tag: '冥想靜心', energy: 85, tip: '點上喜歡的精油，靜心冥想十分鐘，感謝自己本週的努力。' }
+                ]
+            }
+        ];
+
+        // =========================================================================
+        // 2. 本週星象指引卡資料庫
+        // =========================================================================
+        const ORACLE_CARDS = [
+            { num: 'ARCANA I', icon: '🌟', title: '晨曦破曉', keyword: '新的開始・勇氣', desc: '過去的迷霧正在散去，宇宙正為你騰出全新的舞台。不要害怕踏出舒適圈，你所期待的好消息已經在路上了。' },
+            { num: 'ARCANA II', icon: '🌙', title: '靜水深流', keyword: '直覺・內在智慧', desc: '答案不在外界的喧囂裡，而在你安靜下來的那一刻。本週請信任你的直覺，放慢腳步，宇宙會透過夢境或靈感給你提示。' },
+            { num: 'ARCANA III', icon: '☀️', title: '豐盛之輪', keyword: '好運轉動・收穫', desc: '幸運之輪正朝著有利於你的方向轉動！過去你所付出的善意與努力，將在這一週以意想不到的形式回到你身邊。' },
+            { num: 'ARCANA IV', icon: '🪐', title: '星辰引路', keyword: '貴人相助・契機', desc: '你並不孤單，守護星正悄悄為你牽線。保持開放與微笑，本週出現在你生命中的新面孔或一通電話，可能帶來關鍵轉折。' },
+            { num: 'ARCANA V', icon: '🦋', title: '破繭成蝶', keyword: '蛻變・放下執著', desc: '舊的模式已經不再適合現在的你。勇敢放手那些消耗你能量的事物，當你鬆開雙手，才能接住宇宙準備的更大禮物。' },
+            { num: 'ARCANA VI', icon: '💫', title: '心想事成', keyword: '顯化・正向信念', desc: '你的念頭擁有強大的創造力！本週請專注於你「想要」的畫面，而非擔憂的事情，宇宙正在回應你發出的每一道頻率。' }
+        ];
+
+        // =========================================================================
+        // 3. 狀態管理與畫面渲染
+        // =========================================================================
+        let currentZodiacId = 'aries';
+        let currentElementFilter = 'all';
+        let currentDayIndex = 0;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderZodiacGrid();
+            populateBirthdayDays();
+            setupEventListeners();
+            selectZodiac(currentZodiacId, false);
+            lucide.createIcons();
+        });
+
+        function renderZodiacGrid() {
+            const grid = document.getElementById('zodiac-grid');
+            grid.innerHTML = '';
+
+            const elementColors = {
+                fire: 'bg-toon-coral/30 text-ink',
+                earth: 'bg-toon-mint/35 text-ink',
+                air: 'bg-toon-sky/35 text-ink',
+                water: 'bg-toon-lavender/35 text-ink'
+            };
+
+            const list = currentElementFilter === 'all'
+                ? ZODIAC_DATA
+                : ZODIAC_DATA.filter(z => z.element === currentElementFilter);
+
+            list.forEach(zodiac => {
+                const isActive = zodiac.id === currentZodiacId;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `comic-btn p-3 sm:p-3.5 text-left flex flex-col justify-between cursor-pointer ${isActive ? 'zodiac-comic-active' : 'bg-cream-card'}`;
+                btn.onclick = () => selectZodiac(zodiac.id, true);
+
+                btn.innerHTML = `
+                    <div class="flex items-center justify-between w-full mb-1.5">
+                        <span class="text-2xl sm:text-3xl font-display font-bold text-ink">${zodiac.symbol}</span>
+                        <span class="text-[10px] font-black px-1.5 py-0.5 rounded-md border border-ink ${elementColors[zodiac.element]}">
+                            ${zodiac.elementName.replace('星座', '')}
+                        </span>
+                    </div>
+                    <div>
+                        <div class="font-display font-bold text-sm sm:text-base text-ink">${zodiac.name}</div>
+                        <div class="text-[10px] sm:text-xs font-bold text-ink/70 truncate">${zodiac.date}</div>
+                    </div>
+                `;
+                grid.appendChild(btn);
+            });
+        }
+
+        async function selectZodiac(zodiacId, scrollToDetail = false) {
+            currentZodiacId = zodiacId;
+            const data = ZODIAC_DATA.find(z => z.id === zodiacId);
+            if (!data) return;
+
+            renderZodiacGrid();
+
+            const detailPanel = document.getElementById('horoscope-detail');
+            detailPanel.classList.remove('comic-pop-in');
+            void detailPanel.offsetWidth;
+            detailPanel.classList.add('comic-pop-in');
+
+            document.getElementById('detail-watermark').textContent = data.symbol;
+            document.getElementById('detail-symbol-box').textContent = data.symbol;
+            document.getElementById('detail-name').textContent = data.name;
+            document.getElementById('detail-date').textContent = data.date;
+            document.getElementById('detail-summary').textContent = data.summary;
+
+            const badge = document.getElementById('detail-element-badge');
+            const badgeBg = {
+                fire: 'bg-toon-coral/40',
+                earth: 'bg-toon-mint/45',
+                air: 'bg-toon-sky/45',
+                water: 'bg-toon-lavender/45'
+            };
+            badge.className = `px-3 py-0.5 rounded-full text-xs font-black border-2 border-ink text-ink ${badgeBg[data.element]}`;
+            badge.textContent = data.elementName;
+
+            // 星級評分
+            const starsContainer = document.getElementById('detail-stars');
+            starsContainer.innerHTML = '';
+            for (let i = 1; i <= 5; i++) {
+                const filled = i <= data.stars;
+                starsContainer.innerHTML += `
+                    <span class="w-6 h-6 rounded-md border-2 border-ink flex items-center justify-center text-xs font-black ${filled ? 'bg-toon-yellow text-ink shadow-[2px_2px_0px_#1E1B18]' : 'bg-cream-pure text-ink/25'}">
+                        ★
+                    </span>
+                `;
+            }
+
+            // 關鍵字標籤
+            document.getElementById('detail-keywords').innerHTML = data.keywords.map(kw => `
+                <span class="px-3 py-1 rounded-full text-xs font-black bg-cream-pure border-2 border-ink shadow-[2px_2px_0px_#1E1B18] text-ink">
+                    ${kw}
+                </span>
+            `).join('');
+
+            // 四大維度漫畫進度條
+            document.getElementById('dimensions-container').innerHTML = data.dimensions.map(dim => `
+                <div class="comic-panel-sm p-3.5 sm:p-4 bg-cream-pure">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="font-display font-bold text-sm sm:text-base text-ink">${dim.label}</span>
+                        <span class="font-display font-bold text-sm sm:text-base px-2 py-0.5 rounded bg-cream-deep border border-ink text-ink">${dim.score}%</span>
+                    </div>
+                    <div class="w-full h-3.5 bg-cream-base border-2 border-ink rounded-full overflow-hidden mb-2.5">
+                        <div class="h-full ${dim.barClass} border-r-2 border-ink transition-all duration-500" style="width: ${dim.score}%"></div>
+                    </div>
+                    <p class="text-xs sm:text-sm font-medium text-ink/85 leading-relaxed">${dim.desc}</p>
+                </div>
+            `).join('');
+
+            // 開運指南
+            document.getElementById('lucky-color-dot').style.backgroundColor = data.lucky.colorHex;
+            document.getElementById('lucky-color-text').textContent = data.lucky.colorName;
+            document.getElementById('lucky-number').textContent = data.lucky.number;
+            document.getElementById('lucky-direction').textContent = data.lucky.direction;
+            document.getElementById('lucky-item').textContent = data.lucky.item;
+            document.getElementById('lucky-match').textContent = data.lucky.match;
+            document.getElementById('lucky-caution').textContent = data.lucky.caution;
+            document.getElementById('lucky-mantra').textContent = data.lucky.mantra;
+
+            // 每日運勢
+            renderDailyTabs(data);
+            selectDailyTab(currentDayIndex, data);
+
+            if (scrollToDetail && window.innerWidth < 768) {
+                detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function renderDailyTabs(zodiacData) {
+            const tabsContainer = document.getElementById('daily-tabs');
+            tabsContainer.innerHTML = zodiacData.daily.map((item, idx) => {
+                const isSelected = idx === currentDayIndex;
+                return `
+                    <button type="button" onclick="selectDailyTab(${idx})"
+                        class="comic-btn py-2 px-1 text-center cursor-pointer ${
+                            isSelected
+                                ? 'bg-toon-yellow text-ink -translate-y-0.5'
+                                : 'bg-cream-pure text-ink/75 hover:bg-cream-deep'
+                        }">
+                        <div class="text-xs sm:text-sm font-display font-bold">${item.day}</div>
+                        <div class="text-[10px] font-bold hidden sm:block">${item.date}</div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectDailyTab(dayIdx, zodiacData = null) {
+            currentDayIndex = dayIdx;
+            const data = zodiacData || ZODIAC_DATA.find(z => z.id === currentZodiacId);
+            const dayInfo = data.daily[dayIdx];
+
+            renderDailyTabs(data);
+
+            document.getElementById('daily-day-label').textContent = `${dayInfo.day} (${dayInfo.date})`;
+            document.getElementById('daily-tag').textContent = dayInfo.tag;
+            document.getElementById('daily-tip').textContent = dayInfo.tip;
+            document.getElementById('daily-energy').textContent = dayInfo.energy;
+        }
+
+        // =========================================================================
+        // 4. 事件綁定、生日反查與指引卡翻牌
+        // =========================================================================
+        function setupEventListeners() {
+            // 四象篩選
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-toon-yellow');
+                        b.classList.add('bg-cream-pure');
+                    });
+                    btn.classList.add('active', 'bg-toon-yellow');
+                    btn.classList.remove('bg-cream-pure');
+
+                    currentElementFilter = btn.dataset.element;
+                    renderZodiacGrid();
+                });
+            });
+
+            // 生日查詢 Modal
+            const bModal = document.getElementById('birthday-modal');
+            document.getElementById('open-birthday-modal').onclick = () => {
+                bModal.classList.remove('hidden');
+                bModal.classList.add('flex');
+            };
+            document.getElementById('close-birthday-modal').onclick = () => {
+                bModal.classList.add('hidden');
+                bModal.classList.remove('flex');
+            };
+            bModal.addEventListener('click', (e) => {
+                if (e.target === bModal) {
+                    bModal.classList.add('hidden');
+                    bModal.classList.remove('flex');
+                }
+            });
+
+            document.getElementById('find-zodiac-btn').onclick = () => {
+                const m = parseInt(document.getElementById('birth-month').value, 10);
+                const d = parseInt(document.getElementById('birth-day').value, 10);
+                const foundId = getZodiacByDate(m, d);
+
+                currentElementFilter = 'all';
+                filterBtns.forEach(b => {
+                    if (b.dataset.element === 'all') {
+                        b.classList.add('active', 'bg-toon-yellow');
+                        b.classList.remove('bg-cream-pure');
+                    } else {
+                        b.classList.remove('active', 'bg-toon-yellow');
+                        b.classList.add('bg-cream-pure');
+                    }
+                });
+
+                selectZodiac(foundId, true);
+                bModal.classList.add('hidden');
+                bModal.classList.remove('flex');
+            };
+
+            // 星象指引卡 Modal
+            const oModal = document.getElementById('oracle-modal');
+            const cardInner = document.getElementById('oracle-card-inner');
+            let isFlipped = false;
+
+            function prepareRandomOracleCard() {
+                const card = ORACLE_CARDS[Math.floor(Math.random() * ORACLE_CARDS.length)];
+                document.getElementById('oracle-card-num').textContent = card.num;
+                document.getElementById('oracle-card-icon').textContent = card.icon;
+                document.getElementById('oracle-card-title').textContent = card.title;
+                document.getElementById('oracle-card-keyword').textContent = card.keyword;
+                document.getElementById('oracle-card-desc').textContent = card.desc;
+            }
+
+            document.getElementById('open-oracle-modal').onclick = () => {
+                isFlipped = false;
+                cardInner.classList.remove('rotate-y-180');
+                prepareRandomOracleCard();
+                oModal.classList.remove('hidden');
+                oModal.classList.add('flex');
+            };
+
+            document.getElementById('close-oracle-modal').onclick = () => {
+                oModal.classList.add('hidden');
+                oModal.classList.remove('flex');
+            };
+
+            oModal.addEventListener('click', (e) => {
+                if (e.target === oModal) {
+                    oModal.classList.add('hidden');
+                    oModal.classList.remove('flex');
+                }
+            });
+
+            document.getElementById('oracle-card-wrapper').onclick = (e) => {
+                if (e.target.id === 'redraw-oracle-btn') return;
+                if (!isFlipped) {
+                    isFlipped = true;
+                    cardInner.classList.add('rotate-y-180');
+                }
+            };
+
+            document.getElementById('redraw-oracle-btn').onclick = (e) => {
+                e.stopPropagation();
+                isFlipped = false;
+                cardInner.classList.remove('rotate-y-180');
+                setTimeout(prepareRandomOracleCard, 350);
+            };
+        }
+
+        function populateBirthdayDays() {
+            const daySelect = document.getElementById('birth-day');
+            for (let i = 1; i <= 31; i++) {
+                const opt = document.createElement('option');
+                opt.value = i;
+                opt.textContent = `${i} 日`;
+                daySelect.appendChild(opt);
+            }
+        }
+
+        function getZodiacByDate(month, day) {
+            if ((month === 3 && day >= 21) || (month === 4 && day <= 19)) return 'aries';
+            if ((month === 4 && day >= 20) || (month === 5 && day <= 20)) return 'taurus';
+            if ((month === 5 && day >= 21) || (month === 6 && day <= 21)) return 'gemini';
+            if ((month === 6 && day >= 22) || (month === 7 && day <= 22)) return 'cancer';
+            if ((month === 7 && day >= 23) || (month === 8 && day <= 22)) return 'leo';
+            if ((month === 8 && day >= 23) || (month === 9 && day <= 22)) return 'virgo';
+            if ((month === 9 && day >= 23) || (month === 10 && day <= 23)) return 'libra';
+            if ((month === 10 && day >= 24) || (month === 11 && day <= 22)) return 'scorpio';
+            if ((month === 11 && day >= 23) || (month === 12 && day <= 21)) return 'sagittarius';
+            if ((month === 12 && day >= 22) || (month === 1 && day <= 19)) return 'capricorn';
+            if ((month === 1 && day >= 20) || (month === 2 && day <= 18)) return 'aquarius';
+            return 'pisces';
+        }
+    </script>
+</body>
+</html>
